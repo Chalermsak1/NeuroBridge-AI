@@ -1,0 +1,135 @@
+{
+  "mendeley_491_rgb_distal_hand_loso": {
+    "protocol": "Strict 10-Fold Leave-One-Subject-Out Cross-Validation (Subjects 01..10; zero subject leakage)",
+    "modality": "MediaPipe 21-Keypoint 3D HandLandmarker (palm-length normalized distal kinematics + SPARC/NMU)",
+    "total_videos": 491,
+    "valid_hand_extractions": 490,
+    "extraction_success_rate": 0.998,
+    "mean_frame_detection_rate": 0.9938,
+    "global_loso_accuracy": 0.9653,
+    "global_loso_f1": 0.9652,
+    "global_loso_roc_auc": 0.9932,
+    "per_exercise_loso": {
+      "exercise_01": {
+        "description": "Tabletop Water-Bottle Lift",
+        "num_videos": 123,
+        "global_loso_accuracy": 0.935,
+        "global_loso_roc_auc": 0.9773,
+        "specialist_loso_accuracy": 0.9431,
+        "specialist_loso_f1": 0.9457,
+        "specialist_loso_roc_auc": 0.9788
+      },
+      "exercise_02": {
+        "description": "Tabletop Forearm Flexion Raise",
+        "num_videos": 127,
+        "global_loso_accuracy": 1.0,
+        "global_loso_roc_auc": 1.0,
+        "specialist_loso_accuracy": 1.0,
+        "specialist_loso_f1": 1.0,
+        "specialist_loso_roc_auc": 1.0
+      },
+      "exercise_03": {
+        "description": "Tabletop Wrist Flexion/Extension",
+        "num_videos": 121,
+        "global_loso_accuracy": 0.9752,
+        "global_loso_roc_auc": 0.9986,
+        "specialist_loso_accuracy": 0.9669,
+        "specialist_loso_f1": 0.9672,
+        "specialist_loso_roc_auc": 0.9984
+      },
+      "exercise_04": {
+        "description": "Tabletop Finger Opening/Closing",
+        "num_videos": 119,
+        "global_loso_accuracy": 0.9496,
+        "global_loso_roc_auc": 0.991,
+        "specialist_loso_accuracy": 0.9328,
+        "specialist_loso_f1": 0.9333,
+        "specialist_loso_roc_auc": 0.9873
+      }
+    },
+    "per_held_out_subject": {
+      "01": {
+        "num_videos": 51,
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0
+      },
+      "02": {
+        "num_videos": 86,
+        "accuracy": 0.9535,
+        "f1": 0.9524,
+        "roc_auc": 1.0
+      },
+      "03": {
+        "num_videos": 65,
+        "accuracy": 0.9538,
+        "f1": 0.9647,
+        "roc_auc": 0.997
+      },
+      "04": {
+        "num_videos": 84,
+        "accuracy": 0.9405,
+        "f1": 0.9367,
+        "roc_auc": 1.0
+      },
+      "05": {
+        "num_videos": 81,
+        "accuracy": 0.9877,
+        "f1": 0.9877,
+        "roc_auc": 0.9872
+      },
+      "06": {
+        "num_videos": 44,
+        "accuracy": 0.9773,
+        "f1": 0.9756,
+        "roc_auc": 1.0
+      },
+      "07": {
+        "num_videos": 20,
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0
+      },
+      "08": {
+        "num_videos": 20,
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0
+      },
+      "09": {
+        "num_videos": 19,
+        "accuracy": 0.9474,
+        "f1": 0.9524,
+        "roc_auc": 1.0
+      },
+      "10": {
+        "num_videos": 20,
+        "accuracy": 0.9,
+        "f1": 0.9,
+        "roc_auc": 0.99
+      }
+    },
+    "top_10_predictive_distal_features": {
+      "wrist_lift_rom_img": 0.1046,
+      "ex_01_x_wrist_lift_rom_img": 0.1019,
+      "peak_timing_ratio": 0.0996,
+      "wrist_disp_mean_palms": 0.0761,
+      "hand_pitch_rom_deg": 0.0465,
+      "hand_lift_rom_img": 0.0368,
+      "ex_04_x_finger_open_max": 0.032,
+      "finger_open_std": 0.0293,
+      "finger_splay_max": 0.0291,
+      "ex_04_x_thumb_index_ap_rom": 0.0288
+    }
+  },
+  "intellirehabds_seated_chair_wheelchair_validation": {
+    "seated_trials_evaluated": 1205,
+    "unique_seated_subjects": 19,
+    "chair_trials": 844,
+    "wheelchair_trials": 361,
+    "group_kfold_accuracy": 0.8863,
+    "group_kfold_f1": 0.9222,
+    "group_kfold_roc_auc": 0.9347
+  },
+  "saved_model_path": "/Users/chalermsak/Desktop/NeuroBridge AI/models/rgb_exercise_quality_v1.joblib"
+}

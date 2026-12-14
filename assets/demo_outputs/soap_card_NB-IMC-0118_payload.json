@@ -1,0 +1,22 @@
+{
+  "v": "NB1",
+  "id": "NB-IMC-0118",
+  "wk": 8,
+  "side": "R",
+  "dt": "2026-12-14",
+  "quad": "Q4_COMPENSATORY_MASKING_ALERT",
+  "sev": "amber",
+  "cap": 91.4,
+  "adl": 29.3,
+  "fti": 10.6,
+  "rur": 0.741,
+  "aura": 0.655,
+  "tmm": 146.0,
+  "dtci": 0.377,
+  "hike": 16.2,
+  "sparc": -4.5,
+  "drk_s": 5.8,
+  "pain": 2,
+  "fatg": 4,
+  "safe": true
+}

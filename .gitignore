@@ -1,0 +1,27 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# OS & editor clutter
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.part
+
+# Large raw third-party datasets (reproducible via data/README.md & data/download_adl_and_videos.py)
+data/trspd/
+data/mendeley_stroke_videos/
+data/adl_kinematics/
+data/intellirehabds/
+data/ui_prmd/
+data/strokerehab_nyu/
+
+# Third-party MediaPipe binary bundles (reproducible via scripts/setup_models.sh)
+models/mediapipe/*.task

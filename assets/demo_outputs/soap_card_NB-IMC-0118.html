@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>NeuroBridge AI — 45-Second Clinical SOAP Triage Card (NB-IMC-0118)</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Sarabun", "Segoe UI", sans-serif; background:#f8fafc; color:#0f172a; margin:0; padding:20px; }
+  .card { max-width:900px; margin:0 auto; background:#ffffff; border:1px solid #cbd5e1; border-radius:14px; padding:22px 26px; box-shadow:0 6px 20px rgba(15,23,42,0.06); }
+  .header { display:flex; justify-content:space-between; align-items:flex-start; border-bottom:2px solid #e2e8f0; padding-bottom:14px; gap:16px; }
+  .badge { background:#fef3c7; color:#b45309; border:1px solid #fcd34d; border-radius:10px; padding:10px 14px; margin:14px 0; font-weight:700; font-size:1.05em; }
+  .grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:10px; margin:12px 0; }
+  .kpi { background:#f1f5f9; border-radius:10px; padding:10px 12px; }
+  .kpi .lbl { font-size:0.78em; color:#475569; text-transform:uppercase; }
+  .kpi .val { font-size:1.45em; font-weight:800; color:#0f172a; margin-top:2px; }
+  .soap-sec { margin-top:14px; border-left:4px solid #2563eb; padding-left:12px; }
+  .soap-sec h3 { margin:0 0 6px 0; font-size:0.95em; color:#1e3a8a; text-transform:uppercase; letter-spacing:0.03em; }
+  table { width:100%; border-collapse:collapse; font-size:0.9em; margin-top:6px; }
+  th, td { border-bottom:1px solid #e2e8f0; padding:6px 8px; text-align:left; }
+  .chip { display:inline-block; background:#e2e8f0; border-radius:6px; padding:2px 8px; margin:2px 4px 2px 0; font-size:0.84em; }
+  .safety-box { background:#fef2f2; border:1px solid #fca5a5; border-radius:8px; padding:8px 12px; margin-top:10px; color:#991b1b; font-size:0.9em; }
+  .footer { margin-top:16px; font-size:0.78em; color:#64748b; border-top:1px solid #e2e8f0; padding-top:8px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="header">
+    <div>
+      <div style="font-size:0.8em;font-weight:700;color:#2563eb;letter-spacing:0.06em;">NEUROBRIDGE AI · 45-SECOND IMC CLINICAL TRIAGE CARD</div>
+      <h1 style="margin:4px 0 4px 0;font-size:1.45em;">Patient NB-IMC-0118 — Post-Stroke Week 8</h1>
+      <div style="font-size:0.88em;color:#475569;">Affected Side: <b>Right</b> &nbsp;|&nbsp; Date: <b>2026-12-14</b> &nbsp;|&nbsp; Supervising Team: PT / OT IMC Clinic</div>
+    </div>
+    <div style="text-align:center;">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAigAAAIoCAIAAADMb4fSAAARuUlEQVR4nO3dwY3jwJIE0JlFG6Dj+rD+m/J92GN7oD3smYcCKiMzOe+d1SWKpBSoBgP59/v9/gGAlP+KvRMACB4A0ux4AIgSPABECR4AogQPAFGCB4AowQNAlOABIErwABAleACIEjwARAkeAKIEDwBRggeAqJ/TP/j89//82eD3f/+z+nM9Hf/pcd5a53T9U0/HU338Wz7vW9fvup9P17n1ubb/Lj05/Vx2PABECR4AogQPAFGCB4AowQNAlOABIErwADC7x/PkVj/g1Olz7tOe0z9d/5aufsyt89Z1v21X3Zeq7ofdOv7q7291T+h3ye/tEzseAKIEDwBRggeAKMEDQJTgASBK8AAQJXgA2NnjeTJt7ku1W3NBTl9/2le4tf72flXXHJdpc2um9du6+i637p/tPZvf4uO34wEgSvAAECV4AIgSPABECR4AogQPAFGCB4B39Xi26Oq73Fq/+vWnuo6nq+dx6/VdtvROunozW45zCzseAKIEDwBRggeAKMEDQJTgASBK8AAQJXgAiPrnejxdz9F39Qyq+zRb5uicvm+1rvlAXeeh+j65dTzV31/9nv9nxwNAlOABIErwABAleACIEjwARAkeAKIEDwDv6vGYP3H3+f2uXsutfs+0+UOnx3Oqer7RLdXnc1p/qHr9p/PTdR2nseMBIErwABAleACIEjwARAkeAKIEDwBRggeAnT2errkmp6b1Qrrm6FT3garX7zJtnkrX9b11PE/een9Om0vUxY4HgCjBA0CU4AEgSvAAECV4AIgSPABECR4Aov5+v98//5JpPYxpPYC3zmU5Vf25qq/XrXWqe0LTvndb5idtZ8cDQJTgASBK8AAQJXgAiBI8AEQJHgCiBA8As3s803ow03oJXab1Tqrd6otsv75bejNdfaC33ie/TfN7bt0/djwARAkeAKIEDwBRggeAKMEDQJTgASBK8ACws8fTZfs8mGm9gep+QHWPZNp5q+5PVJ//ab237fOHnvwOm4NV/T214wEgSvAAECV4AIgSPABECR4AogQPAFGCB4Con9M/mPb8+K11uvoBXXMypvVLqq/jtL7RtPW3f4+65gx1fe+2s+MBIErwABAleACIEjwARAkeAKIEDwBRggeA2T2ervkWT69/63yR6p7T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" width="118" height="118" alt="Zero-EHR Clinical QR" style="border:1px solid #cbd5e1;border-radius:8px;" />
+      <div style="font-size:0.7em;color:#475569;margin-top:2px;">Zero-EHR Scan (308 B)</div>
+    </div>
+  </div>
+
+  <div class="badge">Quadrant 4: Compensatory Masking Alert (Maladaptive Trunk/Shoulder Strategy)<br><span style='font-size:0.9em;font-weight:500'>กลุ่มที่ 4: เฝ้าระวังการชดเชยท่าทางผิดปกติ (Compensatory Masking)</span></div>
+
+  <div class="grid">
+    <div class="kpi"><div class="lbl">Exercise Capacity</div><div class="val">91<span style="font-size:0.55em;color:#64748b">/100</span></div></div>
+    <div class="kpi"><div class="lbl">Functional Translation (FTI)</div><div class="val">11<span style="font-size:0.55em;color:#64748b">/100</span></div></div>
+    <div class="kpi"><div class="lbl">Drinking Trunk Lean</div><div class="val">146<span style="font-size:0.55em;color:#64748b"> mm</span></div></div>
+    <div class="kpi"><div class="lbl">ROM Transfer (RUR)</div><div class="val">74<span style="font-size:0.55em;color:#64748b">%</span></div></div>
+  </div>
+
+  <div class="soap-sec">
+    <h3>S — Subjective (Home Symptoms &amp; Habitual Use)</h3>
+    <div>Pain (VAS): <b>2/10</b> &nbsp;|&nbsp; Post-Stroke Fatigue: <b>4/10</b> &nbsp;|&nbsp; Reported Daily Paretic Arm Use: <b>55%</b></div>
+  </div>
+
+  <div class="soap-sec">
+    <h3>O — Objective (Calibrated Tabletop Triad: Unloaded vs. SRRR Drinking + Bimanual)</h3>
+    <table>
+      <tr><th>Clinical Biomarker</th><th>Measured Value</th><th>Clinical Reference</th></tr>
+      <tr><td>SRRR 3D Drinking Time &amp; Phases</td><td><b>5.80 s</b> (Edit Score 1.00)</td><td>Healthy ~4–6 s; 5 phases</td></tr>
+      <tr><td>Movement Smoothness (SPARC / NMU)</td><td><b>SPARC -4.50</b> · <b>9 units</b> (ΔSPARC -2.00)</td><td>Closer to 0 / fewer units = smoother</td></tr>
+      <tr><td>Compensation Amplification (ΔTCI / Hike / Head-Drop)</td><td><b>ΔTCI +0.38</b> · Hike <b>16.2°</b> · Head-Drop <b>34%</b></td><td>Flag if Trunk &gt;95 mm or ΔTCI &gt;0.16</td></tr>
+      <tr><td>Bimanual Towel Fold Engagement</td><td><b>active_manipulator (AURA 32.0%, coupling r=0.44)</b></td><td>&ge;30% active; &lt;8% non-use alert</td></tr>
+    </table>
+    <div style='margin-top:8px'><b>Δ vs. Hospital Discharge Baseline:</b> <span class='chip'>delta fti vs discharge: <b>-27.40</b></span><span class='chip'>delta drinking time sec: <b>-2.80</b></span><span class='chip'>delta trunk disp mm: <b>-16.00</b></span><span class='chip'>delta sparc: <b>+0.70</b></span><span class='chip'>delta bimanual aura: <b>+0.22</b></span></div>
+    
+  </div>
+
+  <div class="soap-sec">
+    <h3>A — Assessment (Glass-Box Explainable Attributions)</h3>
+    <ul style="margin:4px 0 8px 18px;padding:0;font-size:0.92em;"><li>Drinking task completed in 5.8s, but trunk leaned 146 mm (ΔTCI=+0.38) with 16.2° shoulder hike and 34% head-drop.</li><li>Bimanual towel fold role: active manipulator (AURA path share=32.0%, temporal coupling r=0.44).</li><li>ยกแก้วสำเร็จใน 5.8 วินาที แต่มีการโน้มลำตัวชดเชย 146 มม. (ΔTCI=+0.38), ยักไหล่ 16.2° และก้มศีรษะลงหาแก้ว 34%</li><li>บทบาทในการพับผ้าสองมือ: active_manipulator (สัดส่วนการใช้งานแขนข้างอ่อนแรง 32.0%, ความสัมพันธ์การขยับสองมือ r=0.44)</li></ul>
+    <table><tr><th>FTI Glass-Box Factor</th><th style="text-align:right">Points</th></tr><tr><td>rom_utilization_transfer (+38 max)</td><td style='text-align:right;font-weight:600;color:#15803d'>+28.16</td></tr><tr><td>daily_and_bimanual_use_AURA (+34 max)</td><td style='text-align:right;font-weight:600;color:#15803d'>+22.26</td></tr><tr><td>adl_movement_smoothness_SPARC (+28 max)</td><td style='text-align:right;font-weight:600;color:#15803d'>+15.27</td></tr><tr><td>trunk_displacement_penalty</td><td style='text-align:right;font-weight:600;color:#b91c1c'>-22.75</td></tr><tr><td>load_compensation_amplification_delta_TCI</td><td style='text-align:right;font-weight:600;color:#b91c1c'>-16.95</td></tr><tr><td>shoulder_hiking_penalty</td><td style='text-align:right;font-weight:600;color:#b91c1c'>-8.20</td></tr><tr><td>head_drop_to_cup_penalty</td><td style='text-align:right;font-weight:600;color:#b91c1c'>-7.20</td></tr></table>
+  </div>
+
+  <div class="soap-sec">
+    <h3>P — Plan (Clinician Decision Support &amp; Caregiver Tabletop Nudge)</h3>
+    <div style="font-size:0.92em;margin-bottom:6px;"><b>PT / OT Action:</b> Check home chair/table ergonomics first, lower cup water weight to stay below flexor-synergy threshold, and train trunk-stabilized reaching.<br><span style='color:#475569'>ตรวจสอบความสูงโต๊ะ-เก้าอี้ที่บ้าน ลดปริมาณน้ำในแก้วให้อยู่ต่ำกว่าเกณฑ์กระตุ้นการเกร็งร่วม และฝึกเอื้อมแขนโดยคุมลำตัวให้ตรง</span></div>
+    <div style="font-size:0.92em;"><b>Caregiver Setup Tip:</b> Use a firm dining chair (not a low soft sofa), keep their back gently against the backrest, and start with a quarter-full light plastic cup.<br><span style='color:#475569'>ให้นั่งเก้าอี้รับประทานอาหารพนักพิงตรง (หลีกเลี่ยงโซฟาเตี้ยนิ่ม) พิงหลังเบาๆ และเริ่มฝึกด้วยแก้วพลาสติกเบาที่ใส่น้ำเพียง 1 ใน 4</span></div>
+  </div>
+
+  <div class="footer">
+    <b>Clinical Decision Support Disclaimer:</b> NeuroBridge AI supports, and never replaces, licensed physical therapists, occupational therapists, or physicians. All clinical treatment adjustments remain under qualified professional supervision.
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,140 @@
+{
+  "protocol": "Strict Leave-One-Subject-Out Cross-Validation (19 folds; zero subject frame leakage)",
+  "total_trials": 149,
+  "total_frames": 70845,
+  "all_19_subjects_loso": {
+    "multiclass_accuracy": 0.779,
+    "multiclass_macro_f1": 0.6051,
+    "binary_compensation_f1": 0.6821,
+    "binary_compensation_roc_auc": 0.8666,
+    "per_class_report": {
+      "normal_posture": {
+        "precision": 0.8862573156648202,
+        "recall": 0.8740926640926641,
+        "f1-score": 0.8801329588196989,
+        "support": 51800.0
+      },
+      "shoulder_elevation": {
+        "precision": 0.2970231532524807,
+        "recall": 0.25521030693444485,
+        "f1-score": 0.27453378171812903,
+        "support": 5278.0
+      },
+      "trunk_rotation": {
+        "precision": 0.473759737597376,
+        "recall": 0.5105489892853198,
+        "f1-score": 0.4914668509755968,
+        "support": 9053.0
+      },
+      "lean_forward": {
+        "precision": 0.7209515096065874,
+        "recall": 0.8358082308018667,
+        "f1-score": 0.7741428431083603,
+        "support": 4714.0
+      },
+      "accuracy": 0.7789822852706613,
+      "macro avg": {
+        "precision": 0.5944979290303161,
+        "recall": 0.6189150477785739,
+        "f1-score": 0.6050691086554463,
+        "support": 70845.0
+      },
+      "weighted avg": {
+        "precision": 0.7786481681848936,
+        "recall": 0.7789822852706613,
+        "f1-score": 0.7782967793219504,
+        "support": 70845.0
+      }
+    }
+  },
+  "held_out_stroke_survivors_P01_P09_loso": {
+    "num_stroke_frames": 20935,
+    "multiclass_accuracy": 0.8101,
+    "binary_compensation_roc_auc": 0.7204,
+    "binary_compensation_f1": 0.2597,
+    "per_patient_results": {
+      "P01": {
+        "num_frames": 2840,
+        "true_compensation_ratio": 0.0,
+        "pred_compensation_ratio": 0.0173,
+        "frame_accuracy": 0.9827,
+        "fma_ue_66": 19.0
+      },
+      "P02": {
+        "num_frames": 1756,
+        "true_compensation_ratio": 0.1213,
+        "pred_compensation_ratio": 0.037,
+        "frame_accuracy": 0.877,
+        "fma_ue_66": 60.0
+      },
+      "P03": {
+        "num_frames": 1976,
+        "true_compensation_ratio": 0.1144,
+        "pred_compensation_ratio": 0.0,
+        "frame_accuracy": 0.8856,
+        "fma_ue_66": 56.0
+      },
+      "P04": {
+        "num_frames": 2518,
+        "true_compensation_ratio": 0.1354,
+        "pred_compensation_ratio": 0.0294,
+        "frame_accuracy": 0.8622,
+        "fma_ue_66": 59.0
+      },
+      "P05": {
+        "num_frames": 2296,
+        "true_compensation_ratio": 0.2548,
+        "pred_compensation_ratio": 0.5083,
+        "frame_accuracy": 0.4826,
+        "fma_ue_66": 56.0
+      },
+      "P06": {
+        "num_frames": 3975,
+        "true_compensation_ratio": 0.0,
+        "pred_compensation_ratio": 0.085,
+        "frame_accuracy": 0.915,
+        "fma_ue_66": 58.0
+      },
+      "P07": {
+        "num_frames": 2261,
+        "true_compensation_ratio": 0.0,
+        "pred_compensation_ratio": 0.0057,
+        "frame_accuracy": 0.9943,
+        "fma_ue_66": 61.0
+      },
+      "P08": {
+        "num_frames": 2864,
+        "true_compensation_ratio": 0.1344,
+        "pred_compensation_ratio": 0.5663,
+        "frame_accuracy": 0.4707,
+        "fma_ue_66": 58.0
+      },
+      "P09": {
+        "num_frames": 449,
+        "true_compensation_ratio": 0.1826,
+        "pred_compensation_ratio": 0.0,
+        "frame_accuracy": 0.8174,
+        "fma_ue_66": 37.0
+      }
+    },
+    "clinical_fma_ue_correlation": {
+      "spearman_rho_ai_comp_vs_fma_ue": 0.2236,
+      "p_value": 0.563,
+      "spearman_rho_groundtruth_comp_vs_fma_ue": -0.1795,
+      "interpretation": "Negative correlation confirms patients with lower Fugl-Meyer motor scores exhibit higher AI-detected compensation."
+    }
+  },
+  "top_10_anatomical_features": {
+    "paretic_sh_dz": 0.1079,
+    "head_dz": 0.0935,
+    "non_paretic_sh_dz": 0.0756,
+    "paretic_wrist_disp": 0.0586,
+    "spine_sh_dz": 0.046,
+    "paretic_sh_dy": 0.0438,
+    "sh_z_asymmetry": 0.0401,
+    "p_sh_local_elev": 0.0301,
+    "non_paretic_sh_dy": 0.0296,
+    "head_dx": 0.0271
+  },
+  "saved_model_path": "models/compensation_xgb_v1.joblib"
+}

@@ -1,0 +1,135 @@
+{
+  "dataset": "Zenodo 24460509 Synchronized 100 Hz Upper-Limb & Hand ADL Kinematics",
+  "files_loaded": [
+    "S01",
+    "S02",
+    "S04",
+    "S04_imp",
+    "S08_imp"
+  ],
+  "total_repetitions_processed": 636,
+  "proximal_to_hand_state_loso": {
+    "protocol": "Strict Leave-One-Person-Out CV (downsampled to 20 Hz mobile camera rate)",
+    "classes": [
+      "IDLE",
+      "OPEN",
+      "CLOSE"
+    ],
+    "frame_accuracy": 0.7632,
+    "frame_macro_f1": 0.7062,
+    "mean_primseq_edit_score": 0.7437,
+    "mean_primseq_action_error_rate": 0.3551
+  },
+  "adl_impairment_detection_cross_subject": {
+    "protocol": "Strict person-disjoint CV across Drinking, Self_Grooming, Manipulation",
+    "evaluated_repetitions": 398,
+    "accuracy": 0.8518,
+    "f1": 0.8249,
+    "roc_auc": 0.9078
+  },
+  "paired_within_subject_synergy_S04_vs_S04_imp": {
+    "Drinking": {
+      "unimpaired_S04": {
+        "task": "Drinking",
+        "condition": "unimpaired",
+        "num_repetitions": 20,
+        "mean_rep_duration_sec": 5.604,
+        "mean_shoulder_elev_rom_deg": 36.94,
+        "mean_elbow_rom_deg": 102.6,
+        "mean_finger_flexion_at_low_load_deg": 31.94,
+        "mean_finger_flexion_at_high_load_deg": 13.77,
+        "synergy_coupling_r": -0.8375,
+        "mean_proximal_sparc": -3.503,
+        "mean_proximal_nmu": 6.05,
+        "open_state_fraction": 0.16
+      },
+      "impaired_S04_imp": {
+        "task": "Drinking",
+        "condition": "impaired",
+        "num_repetitions": 20,
+        "mean_rep_duration_sec": 5.694,
+        "mean_shoulder_elev_rom_deg": 43.72,
+        "mean_elbow_rom_deg": 74.23,
+        "mean_finger_flexion_at_low_load_deg": 34.28,
+        "mean_finger_flexion_at_high_load_deg": 18.29,
+        "synergy_coupling_r": -0.6686,
+        "mean_proximal_sparc": -2.6349,
+        "mean_proximal_nmu": 4.35,
+        "open_state_fraction": 0.1442
+      },
+      "delta_duration_sec": 0.09,
+      "delta_sparc_smoothness": 0.8681,
+      "delta_nmu_units": -1.7,
+      "delta_shoulder_rom_deg": 6.78
+    },
+    "Self_Grooming": {
+      "unimpaired_S04": {
+        "task": "Self_Grooming",
+        "condition": "unimpaired",
+        "num_repetitions": 19,
+        "mean_rep_duration_sec": 6.493,
+        "mean_shoulder_elev_rom_deg": 44.15,
+        "mean_elbow_rom_deg": 116.52,
+        "mean_finger_flexion_at_low_load_deg": 45.85,
+        "mean_finger_flexion_at_high_load_deg": 9.94,
+        "synergy_coupling_r": -0.8065,
+        "mean_proximal_sparc": -3.5357,
+        "mean_proximal_nmu": 6.42,
+        "open_state_fraction": 0.1716
+      },
+      "impaired_S04_imp": {
+        "task": "Self_Grooming",
+        "condition": "impaired",
+        "num_repetitions": 20,
+        "mean_rep_duration_sec": 6.469,
+        "mean_shoulder_elev_rom_deg": 47.86,
+        "mean_elbow_rom_deg": 106.94,
+        "mean_finger_flexion_at_low_load_deg": 52.8,
+        "mean_finger_flexion_at_high_load_deg": 17.2,
+        "synergy_coupling_r": -0.7274,
+        "mean_proximal_sparc": -3.3227,
+        "mean_proximal_nmu": 4.65,
+        "open_state_fraction": 0.1938
+      },
+      "delta_duration_sec": -0.024,
+      "delta_sparc_smoothness": 0.213,
+      "delta_nmu_units": -1.77,
+      "delta_shoulder_rom_deg": 3.71
+    },
+    "Manipulation": {
+      "unimpaired_S04": {
+        "task": "Manipulation",
+        "condition": "unimpaired",
+        "num_repetitions": 40,
+        "mean_rep_duration_sec": 5.698,
+        "mean_shoulder_elev_rom_deg": 43.01,
+        "mean_elbow_rom_deg": 79.31,
+        "mean_finger_flexion_at_low_load_deg": 21.87,
+        "mean_finger_flexion_at_high_load_deg": 14.6,
+        "synergy_coupling_r": -0.3284,
+        "mean_proximal_sparc": -3.4576,
+        "mean_proximal_nmu": 5.6,
+        "open_state_fraction": 0.1518
+      },
+      "impaired_S04_imp": {
+        "task": "Manipulation",
+        "condition": "impaired",
+        "num_repetitions": 39,
+        "mean_rep_duration_sec": 6.364,
+        "mean_shoulder_elev_rom_deg": 32.97,
+        "mean_elbow_rom_deg": 73.35,
+        "mean_finger_flexion_at_low_load_deg": 24.4,
+        "mean_finger_flexion_at_high_load_deg": 18.57,
+        "synergy_coupling_r": -0.2517,
+        "mean_proximal_sparc": -3.1337,
+        "mean_proximal_nmu": 5.51,
+        "open_state_fraction": 0.1658
+      },
+      "delta_duration_sec": 0.666,
+      "delta_sparc_smoothness": 0.3239,
+      "delta_nmu_units": -0.09,
+      "delta_shoulder_rom_deg": -10.04
+    }
+  },
+  "saved_model_path": "/Users/chalermsak/Desktop/NeuroBridge AI/models/flexor_synergy_v1.joblib"
+}
